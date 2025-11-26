@@ -1,0 +1,44 @@
+[
+    {
+        "id": "1",
+        "nombre": "Manzanilla",
+        "descripcion": "Aceite esencial con alta capacidad antiinflamatoria, también efecto sedante",
+        "precio": 10000,
+        "imagen": "./img/manzanilla.png"
+    },
+    {
+        "id": "2",
+        "nombre": "Limón",
+        "descripcion": "Aceite esencial con propiedades energizantes y revitalizantes",
+        "precio": 12000,
+        "imagen": "./img/limon.png"
+    },
+    {
+        "id": "3",
+        "nombre": "Lavanda",
+        "descripcion": "Aceite esencial conocido por sus efectos calmantes y relajantes",
+        "precio": 15000,
+        "imagen": "./img/lavanda.png"  
+    },
+    {
+        "id": "4",
+        "nombre": "Jenjibre",
+        "descripcion": "Aceite esencial con propiedades estimulantes y antisépticas",
+        "precio": 11000,
+        "imagen": "./img/jenjibre.png"
+    },
+    {
+        "id": "5",
+        "nombre": "Menta",
+        "descripcion": "Aceite esencial con efecto refrescante y estimulante",
+        "precio": 9000,
+        "imagen": "./img/menta.png"
+    },
+    {
+        "id": "6",
+        "nombre": "Romero",
+        "descripcion": "Aceite esencial conocido por mejorar la concentración y la memoria",
+        "precio": 14000,
+        "imagen": "./img/romero.png"
+    }
+]

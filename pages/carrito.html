@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css" />
+    <title>Carrito</title>
+</head>
+<body>
+    <header class="header">
+      <p class="header__logo">
+        <a href="./index.html"><img src="../img/logorecontrachico.png" alt="logo" /></a>
+      </p>
+      <nav class="header__nav">
+        <ul>
+          <li>
+            <a href="../index.html">Home</a>
+          </li>
+          <li>
+            <a href="contacto.html">Contacto</a>
+          </li>
+            <li>
+             <a href="carrito.html" class="carrito-icono">
+                  
+                  🛒 <span id="contador-carrito" class="contador-carrito">0</span>
+             </a>
+            </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+        <h1>Carrito de Compras</h1>
+        <section id="contenedor-carrito" class="contenedor-carrito">
+            <!-- Los productos agregados al carrito se mostrarán aquí -->
+        </section>
+        <div class="acciones-carrito" id="acciones-carrito">
+            <!-- Botones para vaciar el carrito y pagar se cargan desde js -->
+        </div>
+       <!--<section id="resumen-carrito">
+            Acá irá el resumen del carrito 
+        </section>-->
+    </main>
+    <footer class="footer">
+      <p>Síguenos en nuestras redes sociales</p>
+      <nav>
+        <ul>
+          <li><img src="../img/whatsapp-chico(2).png" alt="WhatsApp" /></li>
+          <li><img src="../img/instagram-chiquito.png" alt="Instagram" /></li>
+          <li><img src="../img/YouTube_23392.png" alt="YouTube_23392" /></li>
+          <li><img src="../img/tik-tok-chiquito(1).png" alt="Tik-Tok" /></li>
+          <li><img src="../img/facebook-chico.png" alt="Facebook" /></li>
+        </ul>
+      </nav>
+    </footer>
+    <script type="module" src="../js/carrito.js"></script>
+</body>
+</html>
